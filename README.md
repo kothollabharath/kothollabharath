@@ -28,10 +28,8 @@ I'm an aspiring Data Analyst interested in transforming raw data into meaningful
 
 | Project | Description | Tools |
 |---|---|---|
-| [Superstore Sales EDA](https://github.com/kothollabharath/DATHEON-Superstore-Sales-EDA) | Retail sales and profitability analysis | Python, Pandas |
 | [Superstore Sales Dashboard](https://github.com/kothollabharath/Superstore-Sales-Dashboard) | Interactive business intelligence dashboard | Power BI, DAX |
 | [Customer Churn Analytics](https://github.com/kothollabharath/DATHEON-Task3-Customer-Churn-Analytics) | Customer retention and churn analysis | Python, Pandas |
-| [DATHEON Internship](https://github.com/kothollabharath/Datheon_Data_Analytics_and_Power_BI_Internship) | Combined data analytics project portfolio | Python, Power BI |
 
 ## Areas of Interest
 
