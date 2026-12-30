@@ -30,6 +30,7 @@ I'm an aspiring Data Analyst interested in transforming raw data into meaningful
 |---|---|---|
 | [Superstore Sales Dashboard](https://github.com/kothollabharath/Superstore-Sales-Dashboard) | Interactive business intelligence dashboard | Power BI, DAX |
 | [Customer Churn Analytics](https://github.com/kothollabharath/DATHEON-Task3-Customer-Churn-Analytics) | Customer retention and churn analysis | Python, Pandas |
+| [Meat Freshness Classification](https://github.com/kothollabharath/Meat-Freshness-Classification) | Image-based meat freshness classification using four machine learning models | Python, Scikit-learn, Jupyter Notebook |
 
 ## Areas of Interest
 
